@@ -1,0 +1,34 @@
+plugins { id 'com.android.application' version '8.13.2' }
+android {
+    namespace 'com.chpark.kronos'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.chpark.kronos'
+        minSdk 26
+        targetSdk 36
+        versionCode 2
+        versionName '2.0.0'
+    }
+    signingConfigs {
+        if (project.hasProperty('KRONOS_KEYSTORE')) {
+            distribution {
+                storeFile file(project.property('KRONOS_KEYSTORE'))
+                storePassword project.property('KRONOS_STORE_PASSWORD')
+                keyAlias project.property('KRONOS_KEY_ALIAS')
+                keyPassword project.property('KRONOS_KEY_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        debug { applicationIdSuffix '.dev'; versionNameSuffix '-dev' }
+        release {
+            if (signingConfigs.findByName('distribution')) signingConfig signingConfigs.distribution
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    testOptions.unitTests.includeAndroidResources = true
+}
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+}
