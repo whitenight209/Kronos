@@ -1,0 +1,513 @@
+kind	id	name	status	official_help
+action	accelerometer	Accelerometer	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_accelerometer.html
+action	accessibility_services	Accessibility Services	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_accessibility_services.html
+action	accessibility_volume	Accessibility Volume	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_accessibility_volume.html
+action	adb_setup	Adb Setup	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_adb_setup.html
+action	adb_wifi	ADB Wifi	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_adb_wifi.html
+action	airplane_mode	Airplane Mode	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_airplane_mode.html
+action	airplane_radios	Airplane Radios	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_airplane_radios.html
+action	alarm_volume	Alarm Volume	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_alarm_volume.html
+action	anchor	Anchor	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_anchor.html
+action	android_media_control	Media Control	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_android_media_control.html
+action	android_notifier	Android Notifier	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_android_notifier.html
+action	app_info	App Info	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_app_info.html
+action	array_clear	Array Clear	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_array_clear.html
+action	array_compare	Array Compare	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_array_compare.html
+action	array_pop	Array Pop	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_array_pop.html
+action	array_process	Array Process	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_array_process.html
+action	array_push	Array Push	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_array_push.html
+action	array_set	Array Set	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_array_set.html
+action	arrays_merge	Arrays Merge	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_arrays_merge.html
+action	ask_permissions	Ask Permissions	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_ask_permissions.html
+action	assistant_volume	Assistant Volume	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_assistant_volume.html
+action	astrid	Astrid	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_astrid.html
+action	authentication_dialog	Authentication Dialog	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_authentication_dialog.html
+action	auto_sync	Auto-Sync	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_auto_sync.html
+action	beep	Beep	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_beep.html
+action	beyondpod	Beyondpod	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_beyondpod.html
+action	block_phonecalls	Block Phonecalls	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_block_phonecalls.html
+action	bluetooth_connection	Bluetooth Connection	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_bluetooth_connection.html
+action	bluetooth_info	Bluetooth Info	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_bluetooth_info.html
+action	bluetooth_name	Bluetooth ID	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_bluetooth_name.html
+action	bluetooth_sco	Bluetooth Voice	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_bluetooth_sco.html
+action	bluetooth_status	Bluetooth	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_bluetooth_status.html
+action	browse_files	Browse Files	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_browse_files.html
+action	bt_voice_volume	Bt Voice Volume	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_bt_voice_volume.html
+action	button	Button	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_button.html
+action	calendar_insert	Calendar Insert	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_calendar_insert.html
+action	call_log	Call Log	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_call_log.html
+action	call_screening	Call Screening	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_call_screening.html
+action	call_volume	Call Volume	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_call_volume.html
+action	camera	Camera	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_camera.html
+action	cancel_alarm	Cancel Alarm	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_cancel_alarm.html
+action	cancel_notification	Cancel Notification	partial	https://tasker.joaoapps.com/userguide/en/help/ah_cancel_notification.html
+action	car_mode	Car Mode	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_car_mode.html
+action	change_icon_set	Change Icon Set	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_change_icon_set.html
+action	change_widget_icon	Set Widget Icon	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_change_widget_icon.html
+action	change_widget_text	Set Widget Label	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_change_widget_text.html
+action	clear_passphrase	Clear Key	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_clear_passphrase.html
+action	clear_quick_setting	Clear Quick Setting	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_clear_quick_setting.html
+action	clear_variable	Variable Clear	partial	https://tasker.joaoapps.com/userguide/en/help/ah_clear_variable.html
+action	close_system_dialogs	Close System Dialogs	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_close_system_dialogs.html
+action	command	Command	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_command.html
+action	connect_to_wifi	Connect To WiFi	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_connect_to_wifi.html
+action	contact_via_app	Contact Via App	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_contact_via_app.html
+action	contacts	Contacts	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_contacts.html
+action	convert_variable	Variable Convert	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_convert_variable.html
+action	copy_dir	Copy Dir	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_copy_dir.html
+action	copy_file	Copy File	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_copy_file.html
+action	create_scene	Create Scene	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_create_scene.html
+action	crop_image	Crop Image	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_crop_image.html
+action	dailyroads	Dailyroads	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_dailyroads.html
+action	dark_mode	Dark Mode	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_dark_mode.html
+action	data_backup	Data Backup	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_data_backup.html
+action	data_sms	Data Sms	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_data_sms.html
+action	dec_variable	Variable Subtract	partial	https://tasker.joaoapps.com/userguide/en/help/ah_dec_variable.html
+action	decrypt_file	Decrypt File	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_decrypt_file.html
+action	delete_dir	Delete Directory	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_delete_dir.html
+action	delete_file	Delete File	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_delete_file.html
+action	deprecated	Deprecated	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_deprecated.html
+action	destroy_scene	Destroy Scene	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_destroy_scene.html
+action	device_admin_actions	Device Admin Actions	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_device_admin_actions.html
+action	device_owner	Device Owner	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_device_owner.html
+action	dialog_battery_info_settings	Battery Settings	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_dialog_battery_info_settings.html
+action	dialog_input	Input Dialog	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_dialog_input.html
+action	dialog_list	List Dialog	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_dialog_list.html
+action	dialog_pick_input	Pick Input Dialog	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_dialog_pick_input.html
+action	dialog_progress	Progress Dialog	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_dialog_progress.html
+action	dialog_text	Text Dialog	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_dialog_text.html
+action	disable_tasker	Disable	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_disable_tasker.html
+action	dismiss_scene_v2	Dismiss Scene V2	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_dismiss_scene_v2.html
+action	display_density	Display Size	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_display_density.html
+action	divert_phonecalls	Divert Phonecalls	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_divert_phonecalls.html
+action	dpad	Dpad	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_dpad.html
+action	dtmf_volume	Dtmf Volume	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_dtmf_volume.html
+action	duetoday	Duetoday	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_duetoday.html
+action	dump_grant	Dump Grant	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_dump_grant.html
+action	edit_calendar_attendee	Edit Calendar Attendee	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_edit_calendar_attendee.html
+action	edit_calendar_event	Edit Calendar Event	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_edit_calendar_event.html
+action	edit_calendar_reminder	Edit Calendar Reminder	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_edit_calendar_reminder.html
+action	edit_calendar_via_app	Edit Calendar Via App	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_edit_calendar_via_app.html
+action	edit_scene	Edit Scene	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_edit_scene.html
+action	edit_task	Edit Task	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_edit_task.html
+action	else	Else	partial	https://tasker.joaoapps.com/userguide/en/help/ah_else.html
+action	email_compose	Compose Email	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_email_compose.html
+action	encrypt_file	Encrypt File	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_encrypt_file.html
+action	enter_passphrase	Enter Key	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_enter_passphrase.html
+action	execute_scene_v2_component_action	Execute Scene V2 Component Action	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_execute_scene_v2_component_action.html
+action	filter_image	Filter Image	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_filter_image.html
+action	flash	Flash	partial	https://tasker.joaoapps.com/userguide/en/help/ah_flash.html
+action	flip_image	Flip Image	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_flip_image.html
+action	for	For	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_for.html
+action	force_rotation	Force Rotation	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_force_rotation.html
+action	format_date_time	Parse/Format DateTime	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_format_date_time.html
+action	format_json	Format Json	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_format_json.html
+action	function	Tasker Function	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_function.html
+action	gentlealarm	Gentlealarm	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_gentlealarm.html
+action	get_battery_info	Get Battery Info	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_battery_info.html
+action	get_calendar_attendees	Get Calendar Attendees	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_calendar_attendees.html
+action	get_calendar_events	Get Calendar Events	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_calendar_events.html
+action	get_calendar_reminders	Get Calendar Reminders	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_calendar_reminders.html
+action	get_clipboard	Get Clipboard	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_clipboard.html
+action	get_current_location	Get Location v2	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_current_location.html
+action	get_fix	Get Location	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_fix.html
+action	get_image_pixel_colors	Get Pixel Colors	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_image_pixel_colors.html
+action	get_keyboard	Get Keyboard	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_keyboard.html
+action	get_material_you_colors	Get Material You Colors	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_material_you_colors.html
+action	get_network_info	Get Network Info	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_network_info.html
+action	get_scene_v2_element_value	Get Scene V2 Element Value	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_scene_v2_element_value.html
+action	get_screen_info_assistant	Get Screen Info Assistant	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_screen_info_assistant.html
+action	get_sunrise_sunset	Get Sunrise Sunset	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_sunrise_sunset.html
+action	get_voice	Get Voice	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_get_voice.html
+action	go_home	Go Home	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_go_home.html
+action	google_drive_download	GD Download	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_google_drive_download.html
+action	google_drive_list	GD List	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_google_drive_list.html
+action	google_drive_sign_in	GD Sign In	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_google_drive_sign_in.html
+action	google_drive_trash	GD Trash	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_google_drive_trash.html
+action	google_drive_upload_file	GD Upload	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_google_drive_upload_file.html
+action	goto	Goto	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_goto.html
+action	gps_status	GPS	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_gps_status.html
+action	grab_media_button	Media Button Events	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_grab_media_button.html
+action	gunzip_file	GUnzip	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_gunzip_file.html
+action	gzip_file	GZip	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_gzip_file.html
+action	haptic_feedback	Haptic Feedback	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_haptic_feedback.html
+action	hide_scene	Hide Scene	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_hide_scene.html
+action	html_popup	HTML Popup	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_html_popup.html
+action	http_auth	HTTP Auth	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_http_auth.html
+action	http_get	HTTP Get	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_http_get.html
+action	http_head	HTTP Head	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_http_head.html
+action	http_post	HTTP Post	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_http_post.html
+action	http_request	HTTP Request	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_http_request.html
+action	http_response	HTTP Response	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_http_response.html
+action	if	If	partial	https://tasker.joaoapps.com/userguide/en/help/ah_if.html
+action	immersive_mode	Immersive Mode	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_immersive_mode.html
+action	import_data	Import Data	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_import_data.html
+action	inc_variable	Variable Add	partial	https://tasker.joaoapps.com/userguide/en/help/ah_inc_variable.html
+action	input_method_select	Input Method Select	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_input_method_select.html
+action	interrupt_mode	Interrupt Mode	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_interrupt_mode.html
+action	java_code	Java Code	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_java_code.html
+action	java_func	Java Function	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_java_func.html
+action	java_object	Java Object	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_java_object.html
+action	javascript	JavaScript	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_javascript.html
+action	javascriptlet	JavaScriptlet	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_javascriptlet.html
+action	jd_data	Jd Data	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_jd_data.html
+action	jd_status	Jd Status	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_jd_status.html
+action	join_variable	Variable Join	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_join_variable.html
+action	keyboard	Keyboard	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_keyboard.html
+action	keyguard	Keyguard	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_keyguard.html
+action	keyguard_pattern	Keyguard Pattern	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_keyguard_pattern.html
+action	kill_app	Kill App	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_kill_app.html
+action	list_apps	List Apps	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_list_apps.html
+action	list_file_properties	List File Properties	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_list_file_properties.html
+action	list_files	List Files	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_list_files.html
+action	load_app	Launch App	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_load_app.html
+action	load_image	Load Image	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_load_image.html
+action	load_last_app	Load Last App	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_load_last_app.html
+action	location_mode	Location Mode	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_location_mode.html
+action	lock	Lock	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_lock.html
+action	make_dir	Create Directory	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_make_dir.html
+action	make_phonecall	Call	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_make_phonecall.html
+action	match_regex	Simple Match/Regex	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_match_regex.html
+action	matter_light	Matter Light (Experimental)	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_matter_light.html
+action	media_key_listener_grant	Media Key Listener Grant	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_media_key_listener_grant.html
+action	menu	Menu	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_menu.html
+action	mic_mute	Mic Mute	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_mic_mute.html
+action	midi_play	MIDI Play	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_midi_play.html
+action	mms_compose	Compose MMS	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_mms_compose.html
+action	mobile_data_apn	Mobile Data Apn	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_mobile_data_apn.html
+action	mobile_data_direct	Mobile Data Direct	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_mobile_data_direct.html
+action	mobile_network_mode	Mobile Data 2G/3G	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_mobile_network_mode.html
+action	morse	Morse	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_morse.html
+action	move_file	Move	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_move_file.html
+action	music_back	Music Back	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_music_back.html
+action	music_forward	Music Skip	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_music_forward.html
+action	music_play	Music Play	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_music_play.html
+action	music_play_dir	Music Play Dir	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_music_play_dir.html
+action	music_stop	Music Stop	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_music_stop.html
+action	music_volume	Music Volume	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_music_volume.html
+action	navigation_bar	Navigation Bar	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_navigation_bar.html
+action	network_access	Network Access	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_network_access.html
+action	newsrob	Newsrob	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_newsrob.html
+action	nfc_status	NFC	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_nfc_status.html
+action	nfc_tag	NFC Tag	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_nfc_tag.html
+action	night_mode	Night Mode	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_night_mode.html
+action	notification	Notification	partial	https://tasker.joaoapps.com/userguide/en/help/ah_notification.html
+action	notification_channel_info	Notification Category Info	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_notification_channel_info.html
+action	notification_led	Notification Led	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_notification_led.html
+action	notification_pulse	Notification Pulse	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_notification_pulse.html
+action	notification_settings	Notification Settings	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_notification_settings.html
+action	notification_sound	Notification Sound	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_notification_sound.html
+action	notification_vibrate	Vibrate On Notify	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_notification_vibrate.html
+action	notification_volume	Notification Volume	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_notification_volume.html
+action	open_map	Open Map	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_open_map.html
+action	pick_location	Pick Location	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_pick_location.html
+action	pick_photos	Pick Photos	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_pick_photos.html
+action	ping	Ping	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_ping.html
+action	play_ringtone	Play Ringtone	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_play_ringtone.html
+action	plugin	Plugin	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_plugin.html
+action	poke_display	Turn On	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_poke_display.html
+action	popup	Popup	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_popup.html
+action	popup_task_buttons	Popup Task Buttons	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_popup_task_buttons.html
+action	power_menu_action	Device Control (Power Menu Action)	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_power_menu_action.html
+action	power_mode	Power Mode	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_power_mode.html
+action	query_network_data	Query Network Data	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_query_network_data.html
+action	query_next_alarm	Test Next Alarm	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_query_next_alarm.html
+action	query_variable	Variable Query	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_query_variable.html
+action	quick_setting_add	Quick Setting Add	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_quick_setting_add.html
+action	quick_setting_remove	Quick Setting Remove	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_quick_setting_remove.html
+action	radio_status	Radio	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_radio_status.html
+action	read_binary	Read Binary	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_read_binary.html
+action	read_file	Read File	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_read_file.html
+action	read_file_part	Read File Part	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_read_file_part.html
+action	read_logs_grant	Read Logs Grant	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_read_logs_grant.html
+action	reboot	Reboot	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_reboot.html
+action	remote_action_execution	Remote Action Execution	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_remote_action_execution.html
+action	remount	Remount	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_remount.html
+action	request_add_tile	Request Add Tile	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_request_add_tile.html
+action	resize_image	Resize Image	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_resize_image.html
+action	restart_tasker	Restart Tasker	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_restart_tasker.html
+action	return	Return	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_return.html
+action	revert_phonecalls	Revert Phonecalls	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_revert_phonecalls.html
+action	ringer_mode	Sound Mode	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_ringer_mode.html
+action	ringer_vibrate	Vibrate On Ringer	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_ringer_vibrate.html
+action	ringer_volume	Ringer Volume	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_ringer_volume.html
+action	ringtone	Default Ringtone	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_ringtone.html
+action	rotate_image	Rotate Image	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_rotate_image.html
+action	run_action	Run Action	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_run_action.html
+action	run_script	Run SL4A Script	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_run_script.html
+action	run_shell	Run Shell	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_run_shell.html
+action	run_task	Perform Task	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_run_task.html
+action	save_image	Save Image	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_save_image.html
+action	say	Say	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_say.html
+action	say_wavenet	Say WaveNet	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_say_wavenet.html
+action	scan_card	Scan Media	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scan_card.html
+action	scene_element_add_geomarker	Element Add GeoMarker	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_add_geomarker.html
+action	scene_element_background_colour	Element Back Colour	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_background_colour.html
+action	scene_element_border	Element Border	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_border.html
+action	scene_element_create	Element Create	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_create.html
+action	scene_element_delete_geomarker	Element Delete GeoMarker	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_delete_geomarker.html
+action	scene_element_depth	Element Depth	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_depth.html
+action	scene_element_destroy	Element Destroy	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_destroy.html
+action	scene_element_focus	Element Focus	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_focus.html
+action	scene_element_image	Element Image	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_image.html
+action	scene_element_map_control	Element Map Control	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_map_control.html
+action	scene_element_position	Element Position	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_position.html
+action	scene_element_size	Element Size	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_size.html
+action	scene_element_test	Test Element	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_test.html
+action	scene_element_text	Element Text	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_text.html
+action	scene_element_text_colour	Element Text Colour	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_text_colour.html
+action	scene_element_text_size	Element Text Size	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_text_size.html
+action	scene_element_value	Element Value	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_value.html
+action	scene_element_video_control	Element Video Control	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_video_control.html
+action	scene_element_visibility	Element Visibility	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_visibility.html
+action	scene_element_web_control	Element Web Control	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_scene_element_web_control.html
+action	screen_brightness	Display Brightness	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_screen_brightness.html
+action	screen_brightness_auto	Auto Brightness	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_screen_brightness_auto.html
+action	screen_capture	Screen Capture	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_screen_capture.html
+action	screen_timeout	Screen Timeout	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_screen_timeout.html
+action	screencapture_grant	Screencapture Grant	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_screencapture_grant.html
+action	search	Search	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_search.html
+action	search_replace_variable	Variable Search Replace	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_search_replace_variable.html
+action	section_variable	Variable Section	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_section_variable.html
+action	secure_setting	Secure Setting	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_secure_setting.html
+action	secure_setting_grant	Secure Setting Grant	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_secure_setting_grant.html
+action	secure_setting_single	Secure Setting Single	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_secure_setting_single.html
+action	send_intent	Send Intent	partial	https://tasker.joaoapps.com/userguide/en/help/ah_send_intent.html
+action	send_sms	Send Sms	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_send_sms.html
+action	sensor_info	Sensor Info	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_sensor_info.html
+action	set_alarm	Set Alarm	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_alarm.html
+action	set_app_shortcuts	Setup App Shortcuts	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_app_shortcuts.html
+action	set_assistant	Set Assistant	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_assistant.html
+action	set_clipboard	Set Clipboard	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_clipboard.html
+action	set_device_effects	Set Device Effects	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_device_effects.html
+action	set_keyboard	Set Keyboard	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_keyboard.html
+action	set_light	Set Light	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_light.html
+action	set_mobile_network_type	Mobile Network Type	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_mobile_network_type.html
+action	set_passphrase	Set Key	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_passphrase.html
+action	set_quick_setting	Set Quick Setting	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_quick_setting.html
+action	set_sms_app	Set SMS App	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_sms_app.html
+action	set_tasker_icon	Set Tasker Icon	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_tasker_icon.html
+action	set_tasker_pref	Set Tasker Pref	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_tasker_pref.html
+action	set_variable	Variable Set	partial	https://tasker.joaoapps.com/userguide/en/help/ah_set_variable.html
+action	set_variable_random	Variable Randomize	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_variable_random.html
+action	set_variable_structure_type	Set Variable Structure Type	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_variable_structure_type.html
+action	set_variables	Multiple Variables Set	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_variables.html
+action	set_wallpaper	Set Wallpaper	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_set_wallpaper.html
+action	settings_panel	Settings Panel	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_settings_panel.html
+action	share_file	Share File	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_share_file.html
+action	shortcut	Shortcut	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_shortcut.html
+action	show_alarms	Show Alarms	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_show_alarms.html
+action	show_scene	Show Scene	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_show_scene.html
+action	show_scene_v2	Show Scene V2	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_show_scene_v2.html
+action	show_tasker_prefs	Show Prefs	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_show_tasker_prefs.html
+action	shut_up	Shut Up	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_shut_up.html
+action	silence_ringer	Silence Ringer	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_silence_ringer.html
+action	silent_mode	Silent Mode	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_silent_mode.html
+action	sleepbot	Sleepbot	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_sleepbot.html
+action	sms_compose	Compose SMS	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_sms_compose.html
+action	smsbackup	Smsbackup	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_smsbackup.html
+action	sound_effects	Sound Effects	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_sound_effects.html
+action	sound_record	Record Audio	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_sound_record.html
+action	sound_record_stop	Record Audio Stop	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_sound_record_stop.html
+action	speakerphone	Speakerphone	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_speakerphone.html
+action	split_variable	Variable Split	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_split_variable.html
+action	sql_query	SQL Query	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_sql_query.html
+action	start_timer	Start System Timer	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_start_timer.html
+action	status_bar	Status Bar	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_status_bar.html
+action	status_bar_icons	Status Bar Icons	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_status_bar_icons.html
+action	stay_on	Stay On	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_stay_on.html
+action	stop	Stop	partial	https://tasker.joaoapps.com/userguide/en/help/ah_stop.html
+action	stop_fix	Stop Location	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_stop_fix.html
+action	system_lock	System Lock	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_system_lock.html
+action	system_notification_vibrate	System Notification Vibrate	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_system_notification_vibrate.html
+action	system_volume	System Volume	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_system_volume.html
+action	take_call	Take Call	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_take_call.html
+action	take_photo	Take Photo	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_take_photo.html
+action	take_screenshot	Take Screenshot	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_take_screenshot.html
+action	teslaled	Teslaled	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_teslaled.html
+action	test	Test	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_test.html
+action	test_app	Test App	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_test_app.html
+action	test_display	Test Display	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_test_display.html
+action	test_file	Test File	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_test_file.html
+action	test_media	Test Media	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_test_media.html
+action	test_net	Test Net	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_test_net.html
+action	test_phone	Test Phone	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_test_phone.html
+action	test_scene	Test Scene	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_test_scene.html
+action	test_sensor	Test Sensor	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_test_sensor.html
+action	test_system	Test System	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_test_system.html
+action	test_tasker	Test Tasker	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_test_tasker.html
+action	test_variable	Test Variable	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_test_variable.html
+action	tether_usb	USB Tether	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_tether_usb.html
+action	tether_wifi	WiFi Tether (Hotspot)	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_tether_wifi.html
+action	timer_widget_control	Timer Widget Control	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_timer_widget_control.html
+action	timer_widget_set	Timer Widget Set	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_timer_widget_set.html
+action	toggle_app_dock	Toggle Split Screen	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_toggle_app_dock.html
+action	toggle_profile	Profile Status	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_toggle_profile.html
+action	torch	Torch	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_torch.html
+action	trigger_scene_v2_event	Trigger Scene V2 Event	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_trigger_scene_v2_event.html
+action	turn_off_display	Turn Off Display	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_turn_off_display.html
+action	type	Type	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_type.html
+action	unzip_file	UnZip	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_unzip_file.html
+action	update_scene_v2	Update Scene V2	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_update_scene_v2.html
+action	update_scene_v2_overlay	Update Scene V2 Overlay	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_update_scene_v2_overlay.html
+action	variable_map	Variable Map	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_variable_map.html
+action	vibrate	Vibrate	partial	https://tasker.joaoapps.com/userguide/en/help/ah_vibrate.html
+action	vibrate_pattern	Vibrate Pattern	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_vibrate_pattern.html
+action	view_file	Open File	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_view_file.html
+action	view_url	Browse URL	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_view_url.html
+action	voice_command	Voice Command	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_voice_command.html
+action	volume_long_press_grant	Volume Long Press Grant	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_volume_long_press_grant.html
+action	wait	Wait	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_wait.html
+action	wait_for_command	Wait For Command	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_wait_for_command.html
+action	wait_for_scene_v2_result	Wait For Scene V2 Result	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_wait_for_scene_v2_result.html
+action	wait_until	Wait Until	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_wait_until.html
+action	widget_v2	Widget V2	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_widget_v2.html
+action	widgetlocker	Widgetlocker	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_widgetlocker.html
+action	wifi_control	Wifi Control	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_wifi_control.html
+action	wifi_sleep_policy	WiFi Sleep	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_wifi_sleep_policy.html
+action	wifi_status	WiFi	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_wifi_status.html
+action	wimax_status	WiMax	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_wimax_status.html
+action	work_profile	Work Profile	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_work_profile.html
+action	write_binary	Write Binary	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_write_binary.html
+action	write_file	Write File	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_write_file.html
+action	zip_file	Zip	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_zip_file.html
+action	zoom_element_alpha	Zoom Alpha	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_zoom_element_alpha.html
+action	zoom_element_colour	Zoom Colour	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_zoom_element_colour.html
+action	zoom_element_image	Zoom Image	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_zoom_element_image.html
+action	zoom_element_position	Zoom Position	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_zoom_element_position.html
+action	zoom_element_size	Zoom Size	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_zoom_element_size.html
+action	zoom_element_state	Zoom State	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_zoom_element_state.html
+action	zoom_element_text	Zoom Text	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_zoom_element_text.html
+action	zoom_element_text_colour	Zoom Text Colour	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_zoom_element_text_colour.html
+action	zoom_element_text_size	Zoom Text Size	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_zoom_element_text_size.html
+action	zoom_element_visibility	Zoom Visibility	not implemented	https://tasker.joaoapps.com/userguide/en/help/ah_zoom_element_visibility.html
+event	accelerometer_gesture	Gesture	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_accelerometer_gesture.html
+event	accessibility_services_changed	Accessibility Services Changed	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_accessibility_services_changed.html
+event	alarm	Alarm	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_alarm.html
+event	alarm_changed	Alarm Changed	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_alarm_changed.html
+event	alarm_done	Alarm Done	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_alarm_done.html
+event	any_sensor	Any Sensor	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_any_sensor.html
+event	app_changed	App Changed	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_app_changed.html
+event	assist	Assistance Request	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_assist.html
+event	assistant_action	Assistant Action	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_assistant_action.html
+event	battery_changed	Battery Changed	partial	https://tasker.joaoapps.com/userguide/en/help/eh_battery_changed.html
+event	boot_completed	Device Boot	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_boot_completed.html
+event	bt_connect_disconnect	BT Connection	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_bt_connect_disconnect.html
+event	button_search_long	Button: Long Search	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_button_search_long.html
+event	button_view_clicked	Button Widget Clicked	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_button_view_clicked.html
+event	calendar_changed	Calendar Changed	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_calendar_changed.html
+event	call_screened	Call Screened	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_call_screened.html
+event	camera_button	Camera Button	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_camera_button.html
+event	clipboard_changed	Clipboard Changed	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_clipboard_changed.html
+event	command	Command	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_command.html
+event	custom_setting	Custom Setting	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_custom_setting.html
+event	date_set	Date Set	partial	https://tasker.joaoapps.com/userguide/en/help/eh_date_set.html
+event	device_unlock_failed	Device Unlock Failed	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_device_unlock_failed.html
+event	extra_trigger	Extra Trigger	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_extra_trigger.html
+event	file	File	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_file.html
+event	gentle_alarm	Gentle Alarm	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_gentle_alarm.html
+event	http_request	HTTP Request	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_http_request.html
+event	intent_received	Intent Received	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_intent_received.html
+event	kaloer_clock	Kaloer Clock	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_kaloer_clock.html
+event	logcat_entry	Logcat Entry	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_logcat_entry.html
+event	media_mounted	Card Mounted	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_media_mounted.html
+event	media_removed	Card Removed	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_media_removed.html
+event	media_unmounted	Card Unmounted	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_media_unmounted.html
+event	missed_call	Missed Call	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_missed_call.html
+event	monitor_start	Monitor Start	partial	https://tasker.joaoapps.com/userguide/en/help/eh_monitor_start.html
+event	music_track_changed	Music Track Changed	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_music_track_changed.html
+event	new_notification	Notification	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_new_notification.html
+event	new_package	New Package	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_new_package.html
+event	new_window	New Window	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_new_window.html
+event	nfc_tag	NFC Tag	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_nfc_tag.html
+event	notification_clicked	Notification Click	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_notification_clicked.html
+event	notification_removed	Notification Removed	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_notification_removed.html
+event	notifymyandroid	Notifymyandroid	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_notifymyandroid.html
+event	openwatch	Openwatch	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_openwatch.html
+event	package_removed	Package Removed	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_package_removed.html
+event	package_updated	Package Updated	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_package_updated.html
+event	phone_idle	Phone Idle	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_phone_idle.html
+event	phone_offhook	Phone Offhook	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_phone_offhook.html
+event	phone_ringing	Phone Ringing	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_phone_ringing.html
+event	plugin	Plugin	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_plugin.html
+event	pomodroido	Pomodroido	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_pomodroido.html
+event	power_menu_shown	Device Control Shown	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_power_menu_shown.html
+event	quick_setting_clicked	Quick Setting Clicked	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_quick_setting_clicked.html
+event	radardroid	Radardroid	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_radardroid.html
+event	received_data_sms	Received Data SMS	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_received_data_sms.html
+event	received_email	Received Email	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_received_email.html
+event	received_share	Received Share	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_received_share.html
+event	received_sms	Received Text	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_received_sms.html
+event	redditnotify	Redditnotify	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_redditnotify.html
+event	remote_action_token_changed	Remote Action Token Changed	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_remote_action_token_changed.html
+event	scene_v2_event	Scene V2 Event	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_scene_v2_event.html
+event	screebl	Screebl	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_screebl.html
+event	screen_on	Display On	partial	https://tasker.joaoapps.com/userguide/en/help/eh_screen_on.html
+event	secondary_app_opened	Secondary App Opened	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_secondary_app_opened.html
+event	shake	Shake	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_shake.html
+event	shutdown	Device Shutdown	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_shutdown.html
+event	significant_motion	Significant Motion	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_significant_motion.html
+event	sleeping	Sleeping	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_sleeping.html
+event	sms_failure	SMS Failure	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_sms_failure.html
+event	sms_success	SMS Success	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_sms_success.html
+event	steps	Steps Taken	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_steps.html
+event	tick	Tick	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_tick.html
+event	timer_change	Timer Change	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_timer_change.html
+event	user_present	Display Unlocked	partial	https://tasker.joaoapps.com/userguide/en/help/eh_user_present.html
+event	variable_cleared	Variable Cleared	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_variable_cleared.html
+event	variable_set	Variable Set	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_variable_set.html
+event	volume_long_press	Volume Long Press	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_volume_long_press.html
+event	widgetlocker	Widgetlocker	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_widgetlocker.html
+event	wifi_changed	Wifi Changed	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_wifi_changed.html
+event	zoom_click	Zoom Click	not implemented	https://tasker.joaoapps.com/userguide/en/help/eh_zoom_click.html
+state	active_user	Active User	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_active_user.html
+state	airplane_mode	Airplane Mode	partial	https://tasker.joaoapps.com/userguide/en/help/sh_airplane_mode.html
+state	any_sensor	Any Sensor	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_any_sensor.html
+state	battery_level	Battery Level	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_battery_level.html
+state	battery_temperature	Battery Temperature	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_battery_temperature.html
+state	bt_connect	BT Connected	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_bt_connect.html
+state	bt_near	BT Near	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_bt_near.html
+state	bt_status	BT Status	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_bt_status.html
+state	calendar_entry	Calendar Entry	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_calendar_entry.html
+state	call	Call	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_call.html
+state	cells_near	Cell Near	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_cells_near.html
+state	custom_setting	Custom Setting	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_custom_setting.html
+state	dark_mode	Dark Mode	partial	https://tasker.joaoapps.com/userguide/en/help/sh_dark_mode.html
+state	device_idle	Device Idle	partial	https://tasker.joaoapps.com/userguide/en/help/sh_device_idle.html
+state	display_orientation	Display Orientation	partial	https://tasker.joaoapps.com/userguide/en/help/sh_display_orientation.html
+state	display_state	Display State	partial	https://tasker.joaoapps.com/userguide/en/help/sh_display_state.html
+state	docked	Docked	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_docked.html
+state	dreaming	Dreaming	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_dreaming.html
+state	ethernet_connect	Ethernet Connect	partial	https://tasker.joaoapps.com/userguide/en/help/sh_ethernet_connect.html
+state	headset	Headset Plugged	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_headset.html
+state	heart_rate	Heart Rate	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_heart_rate.html
+state	humidity	Humidity	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_humidity.html
+state	keyboard_out	Keyboard Out	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_keyboard_out.html
+state	light_level	Light Level	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_light_level.html
+state	magnetic_field	Magnetic Field	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_magnetic_field.html
+state	media_button	Media Button	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_media_button.html
+state	missed_call	Missed Call	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_missed_call.html
+state	mobile_connect	Mobile Network	partial	https://tasker.joaoapps.com/userguide/en/help/sh_mobile_connect.html
+state	nfc_status	NFC Status	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_nfc_status.html
+state	orientation	Orientation	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_orientation.html
+state	pen_menu	Pen Menu	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_pen_menu.html
+state	pen_out	Pen Out	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_pen_out.html
+state	plugin	Plugin	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_plugin.html
+state	power	Power	partial	https://tasker.joaoapps.com/userguide/en/help/sh_power.html
+state	power_save_mode	Power Save Mode	partial	https://tasker.joaoapps.com/userguide/en/help/sh_power_save_mode.html
+state	pressure	Pressure	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_pressure.html
+state	profile_active	Profile Active	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_profile_active.html
+state	proximity	Proximity Sensor	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_proximity.html
+state	shizuku_available	Shizuku Available	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_shizuku_available.html
+state	signal_strength	Signal Strength	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_signal_strength.html
+state	sleeping	Sleeping	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_sleeping.html
+state	task_running	Task Running	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_task_running.html
+state	temperature	Temperature	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_temperature.html
+state	unread_ms	Unread Text	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_unread_ms.html
+state	usb_connect	USB Connected	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_usb_connect.html
+state	user_active	User Active	partial	https://tasker.joaoapps.com/userguide/en/help/sh_user_active.html
+state	variable_value	Variable Value	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_variable_value.html
+state	vpn_connect	VPN Connected	partial	https://tasker.joaoapps.com/userguide/en/help/sh_vpn_connect.html
+state	wifi_connect	Wifi Connected	partial	https://tasker.joaoapps.com/userguide/en/help/sh_wifi_connect.html
+state	wifi_near	Wifi Near	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_wifi_near.html
+state	work_profile	Work Profile	not implemented	https://tasker.joaoapps.com/userguide/en/help/sh_work_profile.html

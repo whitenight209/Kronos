@@ -12,7 +12,7 @@ import java.util.regex.*;
 final class Engine {
     final Context ctx;
     final SharedPreferences db;
-    static final String[] actions={"notification","cancel_notification","flash","vibrate","set_variable","clear_variable","inc_variable","dec_variable","stop","if","else","end_if","open_link"};
+    static final String[] actions={"notification","cancel_notification","flash","vibrate","set_variable","clear_variable","inc_variable","dec_variable","stop","if","else","end_if","open_link","send_intent"};
     static final Pattern variable=Pattern.compile("%([A-Za-z][A-Za-z0-9_]*)");
     Engine(Context c) { ctx=c.getApplicationContext(); db=ctx.getSharedPreferences("automation",0); }
     JSONObject get(String key) {
@@ -77,6 +77,7 @@ final class Engine {
             case "if": case "set_variable": if(!value.matches("[A-Za-z][A-Za-z0-9_]*=.+")) throw new IllegalArgumentException("이름=값 형식으로 입력하세요."); break;
             case "clear_variable": if(!value.matches("[A-Za-z][A-Za-z0-9_]*")) throw new IllegalArgumentException("변수 이름을 입력하세요."); break;
             case "vibrate": if(!value.matches("[0-9]{1,5}") || Integer.parseInt(value)<1 || Integer.parseInt(value)>10000) throw new IllegalArgumentException("진동은 1~10000ms입니다."); break;
+            case "send_intent": new IntentAction(value).build(java.util.function.UnaryOperator.identity()); break;
             case "open_link":
                 String scheme=android.net.Uri.parse(value).getScheme();
                 if(!Arrays.asList("https","geo","nmap","kakaomap").contains(scheme))
@@ -129,6 +130,7 @@ final class Engine {
                 }
                 if (!active) continue;
                 switch(parts[0]) {
+                    case "send_intent": new IntentAction(raw).send(this,foreground,key,task.optString("name")); break;
                     case "open_link":
                         Intent open=new Intent(Intent.ACTION_VIEW,android.net.Uri.parse(expand(raw)))
                                 .addCategory(Intent.CATEGORY_BROWSABLE).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);

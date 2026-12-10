@@ -9,7 +9,7 @@ final class StepEditor extends LinearLayout {
     private final Activity activity;
     private final List<String> steps = new ArrayList<>();
     private static final String[] names = {"알림 표시","이 태스크의 알림 취소","짧은 메시지 표시","진동",
-            "변수 저장","변수 지우기","변수 더하기","변수 빼기","태스크 중단","변수 값이 같으면","그 외","조건 종료","지도·웹 링크 열기"};
+            "변수 저장","변수 지우기","변수 더하기","변수 빼기","태스크 중단","변수 값이 같으면","그 외","조건 종료","지도·웹 링크 열기","인텐트 전송"};
 
     StepEditor(Activity activity, String stored) {
         super(activity);
@@ -77,6 +77,13 @@ final class StepEditor extends LinearLayout {
 
     private void edit(int index, int type, String value) {
         String action = Engine.actions[type];
+        if(action.equals("send_intent")) {
+            IntentAction.edit(activity,value,line -> {
+                if(index==steps.size()) steps.add(line); else steps.set(index,line);
+                render();
+            });
+            return;
+        }
         boolean assignment = action.equals("set_variable") || action.equals("if");
         boolean arithmetic = action.equals("inc_variable") || action.equals("dec_variable");
         boolean noArgument = action.equals("stop") || action.equals("cancel_notification") || action.equals("else") || action.equals("end_if");
